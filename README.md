@@ -1,9 +1,14 @@
-# prometheus-github-exporter (micro edition)
+<div align = "center">
+  <img alt = "project logo" src = "logo.svg" width = "128" />
+  <h1>prometheus-github-exporter (micro edition)</h1>
 
-This is a GitHub exporter that exports basic metrics from GitHub.
+  A lightweight Prometheus exporter that exports basic metrics from GitHub.
 
 [![Maturity Badge](https://img.shields.io/badge/maturity-Production-brightgreen)](#none)
 [![Discord](https://img.shields.io/discord/846737624960860180?label=Discord%20Server)](https://discord.gg/jhYWWpNJ3v)
+[![Docker Pulls](https://img.shields.io/docker/pulls/jamesread/prometheus-github-exporter-micro)](https://hub.docker.com/r/jamesread/prometheus-github-exporter-micro)
+
+</div>
 
 I wrote this because infinityworks/github-exporter looks to be semi-abandoned - several PRs being ignored, etc. If that project picks up again it may no longer make sense to maintain this exporter.
 
